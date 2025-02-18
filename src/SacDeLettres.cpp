@@ -45,8 +45,9 @@ char SacDeLettres::piocher(){
         return -1;
     }
     int index = rand() % sac.size(); 
-    char lettre = sac[index]; //index de la lettre de 0 à 8 la lettre A par exemple.
-    sac.erase(sac.begin() + index);//supprimer la lettre ajuste le sac taille et décale vers la gauche.
+    swap(sac[index],sac.back());
+    char lettre = sac.back(); 
+    sac.pop_back();
     return lettre;
 }
 
