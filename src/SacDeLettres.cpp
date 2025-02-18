@@ -7,7 +7,6 @@
 #include "SacDeLettres.hpp"
 using namespace std;
 
-    
 
 // Constructeur : Remplit le sac avec les lettres selon leur quantité
 SacDeLettres::SacDeLettres() {
@@ -51,6 +50,7 @@ char SacDeLettres::piocher(){
     sac.pop_back();
     return lettre;
 }
+
 
 int SacDeLettres::obtenirPoints(char lettre) {
     switch (lettre) {
