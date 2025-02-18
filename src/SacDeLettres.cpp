@@ -23,9 +23,7 @@ SacDeLettres::SacDeLettres() {
             sac.push_back(lettre); //ajouter quantité fois une lettre
         }
     }
-    
     srand(time(nullptr)); //initialisation du générateur aléatoire
-
 }
 
 

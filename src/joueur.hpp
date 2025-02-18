@@ -4,12 +4,12 @@
 
 #include <vector>
 #include <iostream>
+#include <map>
 #include "SacDeLettres.hpp"
 using namespace std;
  
 
-struct joueur {
-
+struct Joueur {
     vector<char> lettres; // lettre du joueur
 
     Joueur(SacDeLettres& sac);  // Constructeur qui remplit la main du joueur

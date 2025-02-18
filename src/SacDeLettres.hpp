@@ -4,15 +4,11 @@
 #include <map>
 #include <iostream>
 using namespace std;
-struct SacDeLettres
-{
-    
 
+struct SacDeLettres {
     vector<char> sac;
     map<char, int> lettres;
      
-
-    
     SacDeLettres();
     void afficherSac();
     char piocher();
