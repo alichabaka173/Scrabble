@@ -3,6 +3,7 @@
 #include <map>
 #include <cstdlib>
 #include <ctime>
+#include <utility> 
 #include "SacDeLettres.hpp"
 using namespace std;
 
@@ -20,11 +21,11 @@ using namespace std;
             char lettre = pair.first;
             int quantite = pair.second;
             for (i = 0; i < quantite; ++i) {
-                sac.push_back(lettre);//ajouter quantité foid une letrre
+                sac.push_back(lettre); //ajouter quantité fois une lettre
             }
         }
         
-        srand(time(nullptr)); // Initialisation du générateur aléatoire
+        srand(time(nullptr)); //initialisation du générateur aléatoire
     
     }
 
@@ -45,9 +46,8 @@ char SacDeLettres::piocher(){
         return -1;
     }
     int index = rand() % sac.size(); 
-    swap(sac[index],sac.back());
-    char lettre = sac.back(); 
-    sac.pop_back();
+    char lettre = sac[index]; //index de la lettre de 0 à 8 la lettre A par exemple.
+    sac.erase(sac.begin() + index); //supprimer la lettre ajuste le sac taille et décale vers la gauche.
     return lettre;
 }
 
