@@ -3,7 +3,7 @@ using namespace std;
 
 Joueur::Joueur(SacDeLettres& sac) {
     int i=0;
-    while (i< 7 && !sac.estVide()) {
+    while (i< 7 && !sac.empty()) {
         lettres.push_back(sac.piocher());
          i++;
     }
