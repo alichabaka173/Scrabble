@@ -1,21 +1,17 @@
-#ifndef GADDAG_H
-#define GADDAG_H
+#ifndef gaddag_H
+#define gaddag_H
 
 #include <map>
 #include <string>
+#include "node.hpp"
 using namespace std;
-struct Node {
-    bool isTerminal; // Indique si le nœud est terminal
-    map<char, Node*> children; // Enfants du nœud
 
-    Node();
-};
 
-struct Gaddag {
+struct gaddag {
     Node* root;
 
-    Gaddag();
-    ~Gaddag();
+    gaddag();
+    ~gaddag();
     void insert(string word);
     bool search(string word);
     void clear(Node* node);
