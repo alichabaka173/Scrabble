@@ -1,3 +1,3 @@
-/Users/monashawki/scrabble-etu/build/CMakeFiles/test_board.dir
-/Users/monashawki/scrabble-etu/build/CMakeFiles/edit_cache.dir
-/Users/monashawki/scrabble-etu/build/CMakeFiles/rebuild_cache.dir
+/home/alich/Scrable/scrabble-etu/build/CMakeFiles/test_board.dir
+/home/alich/Scrable/scrabble-etu/build/CMakeFiles/edit_cache.dir
+/home/alich/Scrable/scrabble-etu/build/CMakeFiles/rebuild_cache.dir

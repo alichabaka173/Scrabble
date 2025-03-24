@@ -6,19 +6,18 @@
 
 // Structure de Node
 struct Node {
-    bool terminal;                           // Indique si le nœud est terminal
-    std::map<char, Node*> children;          // Enfants du nœud
+    bool terminal;                           
+    std::map<char, Node*> children;         
 
-    Node();                                  // Constructeur pour initialiser un Node
+    Node();                                  
 };
 
 // Structure de Gaddag
 struct Gaddag {
-    Node* racine;                            // Racine de l'arbre
+    Node* racine;                            
 
-    Gaddag();                                // Constructeur pour initialiser l'arbre
-    void inserer(std::string mot);    // Insère un mot dans l'arbre
-    bool search( std::string mot);     // Recherche un mot dans l'arbre
+    Gaddag();                                
+    void inserer(std::string mot);    
 };
 
 #endif
