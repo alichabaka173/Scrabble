@@ -29,6 +29,7 @@ SacDeLettres::SacDeLettres() {
 
 void SacDeLettres::afficherSac() {
     cout << "Le sac complet  ";
+    cout<<endl;
     for (char lettre : sac) {
         cout << lettre << " ";
     }

@@ -201,6 +201,54 @@ src/bonus.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/bonus.cpp.s
 .PHONY : src/bonus.cpp.s
 
+src/gaddag.o: src/gaddag.cpp.o
+.PHONY : src/gaddag.o
+
+# target to build an object file
+src/gaddag.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/gaddag.cpp.o
+.PHONY : src/gaddag.cpp.o
+
+src/gaddag.i: src/gaddag.cpp.i
+.PHONY : src/gaddag.i
+
+# target to preprocess a source file
+src/gaddag.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/gaddag.cpp.i
+.PHONY : src/gaddag.cpp.i
+
+src/gaddag.s: src/gaddag.cpp.s
+.PHONY : src/gaddag.s
+
+# target to generate assembly for a file
+src/gaddag.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/gaddag.cpp.s
+.PHONY : src/gaddag.cpp.s
+
+src/joueur.o: src/joueur.cpp.o
+.PHONY : src/joueur.o
+
+# target to build an object file
+src/joueur.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/joueur.cpp.o
+.PHONY : src/joueur.cpp.o
+
+src/joueur.i: src/joueur.cpp.i
+.PHONY : src/joueur.i
+
+# target to preprocess a source file
+src/joueur.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/joueur.cpp.i
+.PHONY : src/joueur.cpp.i
+
+src/joueur.s: src/joueur.cpp.s
+.PHONY : src/joueur.s
+
+# target to generate assembly for a file
+src/joueur.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_board.dir/build.make CMakeFiles/test_board.dir/src/joueur.cpp.s
+.PHONY : src/joueur.cpp.s
+
 src/spot.o: src/spot.cpp.o
 .PHONY : src/spot.o
 
@@ -267,6 +315,12 @@ help:
 	@echo "... src/bonus.o"
 	@echo "... src/bonus.i"
 	@echo "... src/bonus.s"
+	@echo "... src/gaddag.o"
+	@echo "... src/gaddag.i"
+	@echo "... src/gaddag.s"
+	@echo "... src/joueur.o"
+	@echo "... src/joueur.i"
+	@echo "... src/joueur.s"
 	@echo "... src/spot.o"
 	@echo "... src/spot.i"
 	@echo "... src/spot.s"

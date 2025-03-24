@@ -1,14 +1,18 @@
 #include "board.hpp"
 #include "SacDeLettres.hpp"
+#include "joueur.hpp"
 #include <iostream>
 #include <sstream>
 
 int main() {
   Board b ;
-  SacDeLettres s;
+  SacDeLettres sacDeLettres;
+sacDeLettres.afficherSac(); // Vérifie si le sac est bien rempli
+ 
+
   //cout<<s.sac[15];
   cout<<endl;
-  s.afficherSac();
+  
   std::cout << b << std::endl ;
 
   std::stringstream ss ;

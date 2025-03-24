@@ -125,10 +125,38 @@ CMakeFiles/test_board.dir/src/SacDeLettres.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_board.dir/src/SacDeLettres.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alich/Scrable/scrabble-etu/src/SacDeLettres.cpp -o CMakeFiles/test_board.dir/src/SacDeLettres.cpp.s
 
+CMakeFiles/test_board.dir/src/joueur.cpp.o: CMakeFiles/test_board.dir/flags.make
+CMakeFiles/test_board.dir/src/joueur.cpp.o: /home/alich/Scrable/scrabble-etu/src/joueur.cpp
+CMakeFiles/test_board.dir/src/joueur.cpp.o: CMakeFiles/test_board.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alich/Scrable/scrabble-etu/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/test_board.dir/src/joueur.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_board.dir/src/joueur.cpp.o -MF CMakeFiles/test_board.dir/src/joueur.cpp.o.d -o CMakeFiles/test_board.dir/src/joueur.cpp.o -c /home/alich/Scrable/scrabble-etu/src/joueur.cpp
+
+CMakeFiles/test_board.dir/src/joueur.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_board.dir/src/joueur.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alich/Scrable/scrabble-etu/src/joueur.cpp > CMakeFiles/test_board.dir/src/joueur.cpp.i
+
+CMakeFiles/test_board.dir/src/joueur.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_board.dir/src/joueur.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alich/Scrable/scrabble-etu/src/joueur.cpp -o CMakeFiles/test_board.dir/src/joueur.cpp.s
+
+CMakeFiles/test_board.dir/src/gaddag.cpp.o: CMakeFiles/test_board.dir/flags.make
+CMakeFiles/test_board.dir/src/gaddag.cpp.o: /home/alich/Scrable/scrabble-etu/src/gaddag.cpp
+CMakeFiles/test_board.dir/src/gaddag.cpp.o: CMakeFiles/test_board.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alich/Scrable/scrabble-etu/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/test_board.dir/src/gaddag.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_board.dir/src/gaddag.cpp.o -MF CMakeFiles/test_board.dir/src/gaddag.cpp.o.d -o CMakeFiles/test_board.dir/src/gaddag.cpp.o -c /home/alich/Scrable/scrabble-etu/src/gaddag.cpp
+
+CMakeFiles/test_board.dir/src/gaddag.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/test_board.dir/src/gaddag.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/alich/Scrable/scrabble-etu/src/gaddag.cpp > CMakeFiles/test_board.dir/src/gaddag.cpp.i
+
+CMakeFiles/test_board.dir/src/gaddag.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/test_board.dir/src/gaddag.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/alich/Scrable/scrabble-etu/src/gaddag.cpp -o CMakeFiles/test_board.dir/src/gaddag.cpp.s
+
 CMakeFiles/test_board.dir/src/test_board.cpp.o: CMakeFiles/test_board.dir/flags.make
 CMakeFiles/test_board.dir/src/test_board.cpp.o: /home/alich/Scrable/scrabble-etu/src/test_board.cpp
 CMakeFiles/test_board.dir/src/test_board.cpp.o: CMakeFiles/test_board.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alich/Scrable/scrabble-etu/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/test_board.dir/src/test_board.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/alich/Scrable/scrabble-etu/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/test_board.dir/src/test_board.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/test_board.dir/src/test_board.cpp.o -MF CMakeFiles/test_board.dir/src/test_board.cpp.o.d -o CMakeFiles/test_board.dir/src/test_board.cpp.o -c /home/alich/Scrable/scrabble-etu/src/test_board.cpp
 
 CMakeFiles/test_board.dir/src/test_board.cpp.i: cmake_force
@@ -145,6 +173,8 @@ test_board_OBJECTS = \
 "CMakeFiles/test_board.dir/src/bonus.cpp.o" \
 "CMakeFiles/test_board.dir/src/spot.cpp.o" \
 "CMakeFiles/test_board.dir/src/SacDeLettres.cpp.o" \
+"CMakeFiles/test_board.dir/src/joueur.cpp.o" \
+"CMakeFiles/test_board.dir/src/gaddag.cpp.o" \
 "CMakeFiles/test_board.dir/src/test_board.cpp.o"
 
 # External object files for target test_board
@@ -154,10 +184,12 @@ test_board: CMakeFiles/test_board.dir/src/board.cpp.o
 test_board: CMakeFiles/test_board.dir/src/bonus.cpp.o
 test_board: CMakeFiles/test_board.dir/src/spot.cpp.o
 test_board: CMakeFiles/test_board.dir/src/SacDeLettres.cpp.o
+test_board: CMakeFiles/test_board.dir/src/joueur.cpp.o
+test_board: CMakeFiles/test_board.dir/src/gaddag.cpp.o
 test_board: CMakeFiles/test_board.dir/src/test_board.cpp.o
 test_board: CMakeFiles/test_board.dir/build.make
 test_board: CMakeFiles/test_board.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alich/Scrable/scrabble-etu/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable test_board"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/alich/Scrable/scrabble-etu/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX executable test_board"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/test_board.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

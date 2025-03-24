@@ -160,4 +160,5 @@ CMakeFiles/test_board.dir/src/SacDeLettres.cpp.o: \
  /usr/include/c++/13/bits/stl_map.h \
  /usr/include/c++/13/bits/stl_multimap.h \
  /usr/include/c++/13/bits/erase_if.h /usr/include/c++/13/ctime \
+ /usr/include/c++/13/utility /usr/include/c++/13/bits/stl_relops.h \
  /home/alich/Scrable/scrabble-etu/src/SacDeLettres.hpp

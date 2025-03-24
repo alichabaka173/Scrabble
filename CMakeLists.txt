@@ -12,6 +12,10 @@ set(test_sources
   src/spot.cpp
   src/SacDeLettres.hpp
   src/SacDeLettres.cpp
+  src/joueur.cpp
+  src/joueur.hpp
+  src/gaddag.hpp
+  src/gaddag.cpp
 )
 
 # Applications
