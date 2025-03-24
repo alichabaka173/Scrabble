@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 /usr/bin/c++ CMakeFiles/test_board.dir/src/board.cpp.o CMakeFiles/test_board.dir/src/bonus.cpp.o CMakeFiles/test_board.dir/src/spot.cpp.o CMakeFiles/test_board.dir/src/SacDeLettres.cpp.o CMakeFiles/test_board.dir/src/joueur.cpp.o CMakeFiles/test_board.dir/src/gaddag.cpp.o CMakeFiles/test_board.dir/src/test_board.cpp.o -o test_board 
+=======
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -arch x86_64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.2.sdk -mmacosx-version-min=15.0 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/test_board.dir/src/board.cpp.o CMakeFiles/test_board.dir/src/bonus.cpp.o CMakeFiles/test_board.dir/src/spot.cpp.o CMakeFiles/test_board.dir/src/SacDeLettres.cpp.o CMakeFiles/test_board.dir/src/test_board.cpp.o -o test_board
+>>>>>>> 322700c872f763e47cfb57ed57664a5dacc15e7d
