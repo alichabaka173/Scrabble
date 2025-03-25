@@ -13,8 +13,8 @@ Gaddag::Gaddag() {
 
 // Fonction pour insérer un mot
 
-void Gaddag::inserer( string mot) {
-void Gaddag::inserer(std::string mot) {
+
+void Gaddag::inserer(string mot) {
 
     Node* current = racine;                  
     for (int i = 0; i < mot.size(); ++i) {
@@ -25,10 +25,10 @@ void Gaddag::inserer(std::string mot) {
     }
     current->terminal = true;                // Marquer le dernier nœud comme terminal
 }
-}
+
 
 // Fonction pour rechercher un mot
-bool Gaddag::search( string mot) {
+bool Gaddag::search(string mot) {
     Node* current = racine;                  
     for (int i = 0; i < mot.size(); ++i) {
         if (current->children.count(mot[i]) == 0) { // Si le caractère n'est pas dans l'arbre
@@ -72,7 +72,7 @@ void Gaddag::dictionnaire() {
 }
 
 
-void Gaddag::inserer1(string mot) {
+/*void Gaddag::inserer1(string mot) {
     for (size_t i = 0; i < mot.size(); ++i) {
         string prefixeInverse = mot.substr(0, i);
         reverse(prefixeInverse.begin(), prefixeInverse.end()); 
@@ -82,4 +82,4 @@ void Gaddag::inserer1(string mot) {
         inserer(gaddagMot);
     }
 }
-
+*/

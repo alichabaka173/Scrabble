@@ -21,15 +21,15 @@ struct Gaddag {
     Node* racine;                            
 
     Gaddag();                                
-<
+
 
     void inserer(string mot);   
    // void afficherMap(Node* node); 
-    bool search( string mot);
+
     void dictionnaire();
-    void inserer1(string mot);
-    void inserer(std::string mot);    
-    bool search(std::string mot);
+   // void inserer1(string mot);
+        
+    bool search(string mot);
 
 };
 
