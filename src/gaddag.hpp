@@ -28,7 +28,6 @@ struct Gaddag {
     bool search( string mot);
     void dictionnaire();
     void inserer1(string mot);
-
     void inserer(std::string mot);    
     bool search(std::string mot);
 
