@@ -11,7 +11,7 @@ Gaddag::Gaddag() {
 }
 
 // Fonction pour insérer un mot
-void Gaddag::inserer( std::string mot) {
+void Gaddag::inserer(std::string mot) {
     Node* current = racine;                  
     for (size_t i = 0; i < mot.size(); ++i) {
         if (current->children.count(mot[i]) == 0) { // Si le nœud n'existe pas
@@ -21,6 +21,7 @@ void Gaddag::inserer( std::string mot) {
     }
     current->terminal = true;                // Marquer le dernier nœud comme terminal
 }
+
 
 // Fonction pour rechercher un mot
 bool Gaddag::search( std::string mot) {
