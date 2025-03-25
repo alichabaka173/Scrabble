@@ -1,17 +1,17 @@
-
-ifndef Node_H
-#define Node_H
+#ifndef NODE_HPP
+#define NODE_HPP
 
 #include <map>
 #include <string>
 
+using namespace std;
 
-
-struct Node {
+class Node {
+public:
     bool isTerminal; // Indique si le nœud est terminal
     map<char, Node*> children; // Enfants du nœud
 
     Node();
 };
 
-#endif
+#endif // NODE_HPP

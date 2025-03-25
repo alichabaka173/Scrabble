@@ -4,13 +4,21 @@
 Node::Node() {
     terminal = false;                        
 }
+<<<<<<< HEAD
+=======
+
+>>>>>>> 28e990f978a4f64a2b6f6eba1f22b4f6c890ce84
 // Constructeur de Gaddag
 Gaddag::Gaddag() {
     racine = new Node();                     
 }
 
 // Fonction pour insérer un mot
+<<<<<<< HEAD
 void Gaddag::inserer( string mot) {
+=======
+void Gaddag::inserer(std::string mot) {
+>>>>>>> 28e990f978a4f64a2b6f6eba1f22b4f6c890ce84
     Node* current = racine;                  
     for (int i = 0; i < mot.size(); ++i) {
         if (current->children.count(mot[i]) == 0) { // Si la lettre n'est pas dans l'arbre
@@ -20,6 +28,7 @@ void Gaddag::inserer( string mot) {
     }
     current->terminal = true;                // Marquer le dernier nœud comme terminal
 }
+
 
 // Fonction pour rechercher un mot
 bool Gaddag::search( string mot) {
