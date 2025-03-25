@@ -2,16 +2,39 @@
 #include "SacDeLettres.hpp"
 #include "joueur.hpp"
 #include <iostream>
+#include <fstream>
 #include <sstream>
+#include "gaddag.hpp"
+#include <cassert>
+using namespace std;
 
 int main() {
   Board b ;
-  SacDeLettres sacDeLettres;
-sacDeLettres.afficherSac(); // Vérifie si le sac est bien rempli
- 
+  
+  Gaddag g;
+g.dictionnaire();
+
+assert(g.search("gg")==false);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
   //cout<<s.sac[15];
-  cout<<endl;
+  std::cout<<endl;
   
   std::cout << b << std::endl ;
 
