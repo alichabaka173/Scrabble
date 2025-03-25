@@ -18,6 +18,8 @@ struct Gaddag {
 
     Gaddag();                                
     void inserer(std::string mot);    
+    bool search(std::string mot);
 };
+
 
 #endif

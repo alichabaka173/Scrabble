@@ -3,6 +3,7 @@
 // Constructeur de Node
 Node::Node() {
     terminal = false;                        
+}
 
 // Constructeur de Gaddag
 Gaddag::Gaddag() {
