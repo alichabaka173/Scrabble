@@ -1,3 +1,5 @@
-node::node(){
-    isTerminal=false;
+#include "node.hpp"
+
+Node::Node() {
+    isTerminal = false;
 }
