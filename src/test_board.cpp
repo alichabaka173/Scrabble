@@ -14,7 +14,7 @@ int main() {
   Gaddag g;
 g.dictionnaire();
 
-assert(g.search("gg")==false);
+assert(g.search("AAS")==false);
 
 
 
