@@ -57,13 +57,13 @@ bool Gaddag::search(string mot) {
 
 
 void Gaddag::dictionnaire() {
-    ifstream fichier("dico.txt"); // Ouvre le fichier
+    ifstream fichier("../src/dico.txt"); // Ouvre le fichier
     string ligne;
 
     if (fichier.is_open()) {
         while (getline(fichier, ligne)) { 
             inserer(ligne);  // Insère chaque mot dans le Gaddag
-            
+            // cout << ligne << endl;
         }
         fichier.close(); // Fermer le fichier après lecture
     } else {
