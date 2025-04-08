@@ -2,10 +2,12 @@
 #define GADDAG_HPP
 
 #include <map>
-#include <string>
 #include <iostream>
 #include <fstream>
 #include <string>
+#include <vector>
+#include "SacDeLettres.hpp"
+
 using namespace std;
 
 // Structure de Node
@@ -31,6 +33,8 @@ struct Gaddag {
         
     bool search(string mot);
 
+    vector<string> genererMotsPossibles(SacDeLettres& sac);
+   
 };
 
 

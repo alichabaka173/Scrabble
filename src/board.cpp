@@ -249,3 +249,12 @@ std::ostream& operator<<(std::ostream& out, const Board& b) {
   return out ;
 }
 
+void Board::placerMot(std::string mot, int ligne, int colonne, bool horizontal) {
+  for (size_t i = 0; i < mot.size(); i++) {
+      if (horizontal) {
+          (*this)(ligne, colonne + i).letter = mot[i];
+      } else {
+          (*this)(ligne + i, colonne).letter = mot[i];
+      }
+  }
+}

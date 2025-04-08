@@ -1,5 +1,10 @@
 #include "gaddag.hpp"
+#include <vector>
+#include <set>
+#include <algorithm>
 
+
+using namespace std;
 // Constructeur de Node
 Node::Node() {
     terminal = false;                        
@@ -83,3 +88,36 @@ void Gaddag::dictionnaire() {
     }
 }
 */
+
+vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
+    vector<char> tirage;
+    
+    // Étape 1 : Piocher 7 lettres
+    for (int i = 0; i < 7; ++i) {
+        tirage.push_back(sac.piocher());
+    }
+
+    cout << "Lettres piochées : ";
+    for (char c : tirage) cout << c << " ";
+    cout << endl;
+
+    set<string> motsTrouvés;  // on utilise un set pour éviter les doublons
+
+    // Étape 2 & 3 : Générer les permutations et tester chaque sous-mot
+    sort(tirage.begin(), tirage.end());
+
+    do {
+        for (int len = 2; len <= 7; ++len) {
+            string mot(tirage.begin(), tirage.begin() + len);
+            if (search(mot)) {
+                motsTrouvés.insert(mot);
+            }
+        }
+    } while (next_permutation(tirage.begin(), tirage.end()));
+
+    // Transformer le set en vector à retourner
+    vector<string> resultat(motsTrouvés.begin(), motsTrouvés.end());
+    return resultat;
+}
+
+

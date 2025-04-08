@@ -1,7 +1,7 @@
 #pragma once
 
 #include "spot.hpp"
-
+#include <string>
 #include <iostream>
 
 /* Scrabble board */
@@ -13,6 +13,7 @@ struct Board {
   //i/o to files
   void save(std::ostream& out) ;
   void load(std::istream& in) ;
+  void placerMot( std::string mot, int ligne, int colonne, bool horizontal);
 
   //access to the spots by coordinates
   Spot operator()(unsigned char l, unsigned char c) const ;

@@ -69,3 +69,12 @@ int SacDeLettres::obtenirPoints(char lettre) {
             return 0;  
     }
 }
+
+
+int SacDeLettres::calculerScoreMot(string mot) {
+    int score = 0;
+    for (char lettre : mot) {
+        score += obtenirPoints(lettre);
+    }
+    return score;
+}
