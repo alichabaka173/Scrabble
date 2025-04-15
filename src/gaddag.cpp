@@ -110,24 +110,17 @@ void Gaddag::dictionnaire() {
 //     return resultat;
 // }
 
-vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
-    // Créer une instance de Joueur pour piocher 7 lettres
-    Joueur joueur(sac);
-
-    // Afficher les lettres du joueur
-    cout << "Lettres du joueur : ";
-    joueur.afficherLettres();
-
+vector<string> Gaddag::genererMotsPossibles(const vector<char>& lettresJoueur) {
     set<string> motsTrouvés;  // Utiliser un set pour éviter les doublons
 
     // Générer les permutations et tester chaque sous-mot
-    vector<char> tirage = joueur.lettres;  // Utiliser les lettres du joueur
+    vector<char> tirage = lettresJoueur;  // Utiliser les lettres du joueur
     sort(tirage.begin(), tirage.end());
 
     do {
         for (int len = 2; len <= 7; ++len) {
             string mot(tirage.begin(), tirage.begin() + len);
-            if (search(mot)) {
+            if (search(mot)) {  // Vérifier si le mot existe dans le dictionnaire
                 motsTrouvés.insert(mot);
             }
         }

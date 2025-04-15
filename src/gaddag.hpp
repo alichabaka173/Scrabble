@@ -32,7 +32,8 @@ struct Gaddag {
         
     bool search(string mot);
 
-    vector<string> genererMotsPossibles(SacDeLettres& sac);
+    // vector<string> genererMotsPossibles(SacDeLettres& sac);
+    vector<string> genererMotsPossibles(const vector<char>& lettresJoueur);
 };
 
 

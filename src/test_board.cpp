@@ -138,15 +138,19 @@ int main() {
     Board b;
     SacDeLettres sac;
     Gaddag g;
+    Joueur joueur(sac);
     
     // Charger le dictionnaire
     g.dictionnaire();
+
+    // Afficher les lettres piochées par le joueur
+    joueur.afficherLettres();
 
     // Vérification de la présence du mot "ABACA" dans le dictionnaire
     assert(g.search("ABACA") == true);
 
     // Générer les mots possibles à partir des lettres du sac
-    vector<string> motsPossibles = g.genererMotsPossibles(sac);
+    vector<string> motsPossibles = g.genererMotsPossibles(joueur.lettres);
 
     // Initialisation des variables pour le meilleur mot et son score
     string meilleurMot;
