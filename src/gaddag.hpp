@@ -21,20 +21,17 @@ struct Node {
 // Structure de Gaddag
 struct Gaddag {
     Node* racine;                            
-
     Gaddag();                                
 
-
     void inserer(string mot);   
-   // void afficherMap(Node* node); 
+    // void afficherMap(Node* node); 
 
     void dictionnaire();
-   // void inserer1(string mot);
+    // void inserer1(string mot);
         
     bool search(string mot);
 
     vector<string> genererMotsPossibles(SacDeLettres& sac);
-   
 };
 
 

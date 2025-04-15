@@ -10,7 +10,6 @@ Node::Node() {
     terminal = false;                        
 }
 
-
 // Constructeur de Gaddag
 Gaddag::Gaddag() {
     racine = new Node();                     
@@ -26,9 +25,8 @@ void Gaddag::inserer(string mot) {
         }
         current = current->children[mot[i]]; 
     }
-    current->terminal = true;                // Marquer le dernier nœud comme terminal
+    current->terminal = true; // Marquer le dernier nœud comme terminal
 }
-
 
 // Fonction pour rechercher un mot
 bool Gaddag::search(string mot) {
@@ -39,10 +37,8 @@ bool Gaddag::search(string mot) {
         }
         current = current->children[mot[i]]; 
     }
-    return current->terminal;                // Vérifier si le dernier nœud est terminal
+    return current->terminal; // Vérifier si le dernier nœud est terminal
 }
-
-
 
 /*void Gaddag::afficherMap(Node* node) {
     if (node == nullptr) return;
@@ -54,7 +50,6 @@ bool Gaddag::search(string mot) {
     }
 }
 */
-
 
 void Gaddag::dictionnaire() {
     ifstream fichier("../src/dico.txt"); // Ouvre le fichier
@@ -78,7 +73,6 @@ void Gaddag::dictionnaire() {
         reverse(prefixeInverse.begin(), prefixeInverse.end()); 
         string gaddagMot = prefixeInverse + "+" + mot.substr(i);
 
-        
         inserer(gaddagMot);
     }
 }
@@ -88,7 +82,7 @@ void Gaddag::dictionnaire() {
 vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
     vector<char> tirage;
     
-    // Étape 1 : Piocher 7 lettres
+    // Piocher 7 lettres
     for (int i = 0; i < 7; ++i) {
         tirage.push_back(sac.piocher());
     }
@@ -97,9 +91,9 @@ vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
     for (char c : tirage) cout << c << " ";
     cout << endl;
 
-    set<string> motsTrouvés;  // on utilise un set pour éviter les doublons
+    set<string> motsTrouvés;  // On utilise un set pour éviter les doublons
 
-    // Étape 2 & 3 : Générer les permutations et tester chaque sous-mot
+    // Générer les permutations et tester chaque sous-mot
     sort(tirage.begin(), tirage.end());
 
     do {
