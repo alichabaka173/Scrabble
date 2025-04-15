@@ -3,8 +3,8 @@
 #include <set>
 #include <algorithm>
 
-
 using namespace std;
+
 // Constructeur de Node
 Node::Node() {
     terminal = false;                        
@@ -17,8 +17,6 @@ Gaddag::Gaddag() {
 }
 
 // Fonction pour insérer un mot
-
-
 void Gaddag::inserer(string mot) {
 
     Node* current = racine;                  
@@ -43,9 +41,6 @@ bool Gaddag::search(string mot) {
     }
     return current->terminal;                // Vérifier si le dernier nœud est terminal
 }
-
-
-
 
 
 
@@ -89,6 +84,7 @@ void Gaddag::dictionnaire() {
 }
 */
 
+
 vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
     vector<char> tirage;
     
@@ -119,5 +115,3 @@ vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
     vector<string> resultat(motsTrouvés.begin(), motsTrouvés.end());
     return resultat;
 }
-
-
