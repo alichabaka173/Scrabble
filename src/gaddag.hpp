@@ -7,6 +7,7 @@
 #include <string>
 #include <vector>
 #include "sac_lettres.hpp"
+#include "joueur.hpp"
 
 using namespace std;
 

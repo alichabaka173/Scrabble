@@ -79,21 +79,49 @@ void Gaddag::dictionnaire() {
 */
 
 
-vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
-    vector<char> tirage;
+// vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
+//     vector<char> tirage;
     
-    // Piocher 7 lettres
-    for (int i = 0; i < 7; ++i) {
-        tirage.push_back(sac.piocher());
-    }
+//     // Piocher 7 lettres
+//     for (int i = 0; i < 7; ++i) {
+//         tirage.push_back(sac.piocher());
+//     }
 
-    cout << "Lettres piochées : ";
-    for (char c : tirage) cout << c << " ";
-    cout << endl;
+//     cout << "Lettres piochées : ";
+//     for (char c : tirage) cout << c << " ";
+//     cout << endl;
 
-    set<string> motsTrouvés;  // On utilise un set pour éviter les doublons
+//     set<string> motsTrouvés;  // On utilise un set pour éviter les doublons
+
+//     // Générer les permutations et tester chaque sous-mot
+//     sort(tirage.begin(), tirage.end());
+
+//     do {
+//         for (int len = 2; len <= 7; ++len) {
+//             string mot(tirage.begin(), tirage.begin() + len);
+//             if (search(mot)) {
+//                 motsTrouvés.insert(mot);
+//             }
+//         }
+//     } while (next_permutation(tirage.begin(), tirage.end()));
+
+//     // Transformer le set en vector à retourner
+//     vector<string> resultat(motsTrouvés.begin(), motsTrouvés.end());
+//     return resultat;
+// }
+
+vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
+    // Créer une instance de Joueur pour piocher 7 lettres
+    Joueur joueur(sac);
+
+    // Afficher les lettres du joueur
+    cout << "Lettres du joueur : ";
+    joueur.afficherLettres();
+
+    set<string> motsTrouvés;  // Utiliser un set pour éviter les doublons
 
     // Générer les permutations et tester chaque sous-mot
+    vector<char> tirage = joueur.lettres;  // Utiliser les lettres du joueur
     sort(tirage.begin(), tirage.end());
 
     do {
@@ -105,7 +133,7 @@ vector<string> Gaddag::genererMotsPossibles(SacDeLettres& sac) {
         }
     } while (next_permutation(tirage.begin(), tirage.end()));
 
-    // Transformer le set en vector à retourner
+    // Convertir le set en vector pour le retourner
     vector<string> resultat(motsTrouvés.begin(), motsTrouvés.end());
     return resultat;
 }
