@@ -1,20 +1,21 @@
 #include "joueur.hpp"
+
 using namespace std;
 
 Joueur::Joueur(SacDeLettres& sac) {
-    int i=0;
-    while (i< 7 && !sac.sac.empty()) {
+    int i = 0;
+    while (i < 7 && !sac.sac.empty()) {
         lettres.push_back(sac.piocher());
-         i++;
+        i++;
     }
 }
 
 void Joueur::afficherLettres()  {
-    std::cout << "Lettres du joueur : ";
+    cout << "Lettres du joueur : ";
     for (char lettre : lettres) {
-        std::cout << lettre << " ";
+        cout << lettre << " ";
     }
-    std::cout << std::endl;
+    cout << endl;
 }
 
 
