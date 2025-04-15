@@ -1,7 +1,7 @@
 /*
 
 #include "board.hpp"
-#include "SacDeLettres.hpp"
+#include "sac_lettres.hpp"
 #include "joueur.hpp"
 #include "gaddag.hpp"
 #include <iostream>
@@ -123,7 +123,7 @@ int main() {
 */
 
 #include "board.hpp"
-#include "SacDeLettres.hpp"
+#include "sac_lettres.hpp"
 #include "joueur.hpp"
 #include "gaddag.hpp"
 #include <iostream>
