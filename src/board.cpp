@@ -249,6 +249,7 @@ std::ostream& operator<<(std::ostream& out, const Board& b) {
   return out ;
 }
 
+//placer un mot sur le plateau en prenant en paramètre le mot, la ligne, la colonne et l'orientation
 void Board::placerMot(std::string mot, int ligne, int colonne, bool horizontal) {
   for (size_t i = 0; i < mot.size(); i++) {
       if (horizontal) {
